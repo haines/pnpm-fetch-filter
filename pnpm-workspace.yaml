@@ -1,0 +1,4 @@
+packages:
+  - packages/*
+
+storeDir: node_modules/.pnpm-store
